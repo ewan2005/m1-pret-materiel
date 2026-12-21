@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| **Numéro ETU** | |
-| **Nom et prénom** | |
-| **Date** | |
+| **Numéro ETU** |ETU003389|
+| **Nom et prénom** |TSARAZAKA Ewan Judio |
+| **Date** |21/12/2026 |
 | **Durée réelle** | |
-| **Dépôt public** | |
+| **Dépôt public** |https://github.com/ewan2005/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
 | **Dernier commit** | |
 
@@ -18,11 +18,11 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☒ | ☐ |
+| Formulaire HTML | ☐ | ☐ | ☐ | ☒ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☒ | ☐ | ☐ |
+| Grille Bootstrap | ☐ | ☒ | ☐ | ☐ |
+| Tests responsive | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
@@ -32,7 +32,7 @@ Une ligne par étape, remplie pendant le travail.
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+|18:17 | 1 |j'ai commencer par completer les partie a completer dans l'exemple de page de liste et ensuite j'ai ajouter 3 ligne d'equipent dans la liste |-|-|
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse :meta viewport indique au navigateur comment afficher la page sur les ecrans mobiles ou tablettes.On separe thread et tbody car ces balises separe clairement l'en-tete du contenu.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
