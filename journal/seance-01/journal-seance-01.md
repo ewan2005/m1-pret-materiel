@@ -36,7 +36,7 @@ Une ligne par étape, remplie pendant le travail.
 |18:40 | 2 |j'ai pris les contenu de la page liste.html et j'ai remplacer le contenu dans la balise main par l'exemple donner ensuite j'ai completer les parties a completer |-|-|
 |19:15 | 3 |j'ai ajouter les dans les balises les class css de bootstrap et bien suivi le cahier de charge donnee |je savais peu de notion de l'usage de bootstrap je ne savais pas certains class utiliser|je me suis d'abord documenter avant de proceder a l'usage de bootstrap dans la page de formulaire et liste |
 |19:55 | 4 |j'ai capturer les pages en format 360px,768px et 1280px |-|-|
-| | 5 | | | |
+|20:10 | 5 |j'ai creer une page detail.html a partir d'une maquette qui est donner |-|-|
 | | 6 | | | |
 
 ### Questions posées par le TP
