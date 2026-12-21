@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 |---|---|---|---|---|
 |18:17 | 1 |j'ai commencer par completer les partie a completer dans l'exemple de page de liste et ensuite j'ai ajouter 3 ligne d'equipent dans la liste |-|-|
 |18:40 | 2 |j'ai pris les contenu de la page liste.html et j'ai remplacer le contenu dans la balise main par l'exemple donner ensuite j'ai completer les parties a completer |-|-|
-| | 3 | | | |
+|19:15 | 3 |j'ai ajouter les dans les balises les class css de bootstrap et bien suivi le cahier de charge donnee |je savais peu de notion de l'usage de bootstrap je ne savais pas certains class utiliser|je me suis d'abord documenter avant de proceder a l'usage de bootstrap dans la page de formulaire et liste |
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse :La navigation se replie sous 768 px.La classe navbar-expand-md commande ce seuil.
 
 ---
 
@@ -61,25 +61,24 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** (durée, résultat) :
-- **Prompt envoyé** :
-- **Réponse retenue** (résumé) :
-- **Réponse rejetée ou modifiée**, avec la raison :
-- **Vérification effectuée** (documentation, test dans le navigateur, validateur) :
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Partie / niveau** : 1 / 1
+- **Essai seul avant le prompt** : J’ai essayé de compléter les emplacements de liste.html sans aide, pendant environ 15 minutes.
+- **Prompt envoyé** :À quoi sert meta charset?
+- **Réponse retenue** :J’ai retenu que meta charset=UTF-8 affiche correctement les caractères français.
+- **Réponse rejetée ou modifiée** :Aucune réponse majeure n’a été rejetée
+- **Vérification effectuée** : j'aitester sur un validateur et lancer la page dans un navigateur pour voir
+- **Apprentissage** :’ai compris que UTF-8 permet d’afficher correctement les accents français
 
 ### Échange n° 2
 
-- **Partie / niveau** :
-- **Essai seul avant le prompt** :
-- **Prompt envoyé** :
-- **Réponse retenue** :
-- **Réponse rejetée ou modifiée** :
-- **Vérification effectuée** :
-- **Apprentissage** :
+- **Partie / niveau** :3/3
+- **Essai seul avant le prompt** :J’ai essayé d’utiliser les classes Bootstrap dans la navigation et le tableau, avec difficulté.
+- **Prompt envoyé** :Comment appliquer les classes Bootstrap pour la navigation, le tableau et le formulaire ?
+- **Réponse retenue** :J’ai utilisé container, navbar, navbar-expand-md, table-striped, table-hover, form-control et les classes des dates.
+- **Réponse rejetée ou modifiée** :j'ai verifier les classes utiliser et ajuster ensuite
+- **Vérification effectuée** :J’ai testé les pages dans le navigateur à plusieurs tailles d’écran : environ 360, 768 et 1280 px.
+- **Apprentissage** :J’ai appris que les classes Bootstrap permettent de modifier rapidement la présentation sans écrire beaucoup de CSS personnalisé.
 
-*(Dupliquez le bloc autant de fois que nécessaire.)*
 
 ---
 
