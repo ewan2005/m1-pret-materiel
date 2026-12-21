@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
 |18:17 | 1 |j'ai commencer par completer les partie a completer dans l'exemple de page de liste et ensuite j'ai ajouter 3 ligne d'equipent dans la liste |-|-|
-| | 2 | | | |
+|18:40 | 2 |j'ai pris les contenu de la page liste.html et j'ai remplacer le contenu dans la balise main par l'exemple donner ensuite j'ai completer les parties a completer |-|-|
 | | 3 | | | |
 | | 4 | | | |
 | | 5 | | | |
@@ -47,7 +47,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse :La difference entre id et name : id elle sert identifier un element de maniere unique dans la page et name elle definit le nom de la donnee envoyee dans le formulaire. Ce qui servira a php sera name.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
