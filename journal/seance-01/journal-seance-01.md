@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 |19:15 | 3 |j'ai ajouter les dans les balises les class css de bootstrap et bien suivi le cahier de charge donnee |je savais peu de notion de l'usage de bootstrap je ne savais pas certains class utiliser|je me suis d'abord documenter avant de proceder a l'usage de bootstrap dans la page de formulaire et liste |
 |19:55 | 4 |j'ai capturer les pages en format 360px,768px et 1280px |-|-|
 |20:10 | 5 |j'ai creer une page detail.html a partir d'une maquette qui est donner |-|-|
-| | 6 | | | |
+|20:40 | 6 |j'ai redéfinis la couleur primaire de Bootstrap dans style.css|-|-|
 
 ### Questions posées par le TP
 
@@ -92,8 +92,8 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ## 5. Défi de niveau 3 (si réalisé)
 
-- **Défi choisi** (A, B, C ou D) :
-- **Démarche suivie** :
+- **Défi choisi** (A, B, C ou D) : A,Redéfinir la couleur primaire de Bootstrap dans style.css
+- **Démarche suivie** :ajout de couleur primaire a utiliser dans style.css au lieu d'utiliser celle de bootstrap
 - **Résultat** (captures dans `journal/seance-01/captures/`) :
 - **Limites constatées** :
 
@@ -112,47 +112,51 @@ Pour le défi C (Tailwind), complétez la comparaison :
 
 **1. Quatre balises sémantiques de structure et leur rôle**
 
-> 
+> <header> : représente l’en-tête de la page. 
+  <nav> : contient les liens de navigation. 
+  <main> : contient le contenu principal unique. 
+  <footer> : représente le pied de page.
 
 **2. Pourquoi associer `label` et champ avec `for` et `id` ?**
 
-> 
+> for doit contenir l’identifiant du champ placé dans id. Cette association permet de cliquer sur le texte du label pour sélectionner ou placer le curseur dans le champ.
 
 **3. Effet de `col-md-6` à 500 px, puis à 900 px**
 
-> 
+> À 500 px, l’écran est inférieur au point d’arrêt md fixé à 768 px. Les éléments prennent donc leur largeur normale, généralement la largeur complète. À 900 px, l’écran dépasse 768 px : chaque élément utilisant col-md-6 occupe 6 colonnes sur 12, soit environ la moitié de la largeur.
 
 **4. Différence entre `container` et `container-fluid`**
 
-> 
+> -container: centre le contenu et impose une largeur maximale selon la taille de l’écran. 
+-container-fluid: occupe toute la largeur disponible, sans largeur maximale.
 
 **5. Priorité entre `style.css` et Bootstrap pour une même propriété**
 
-> 
+> Le fichier CSS chargé en dernier a généralement priorité sur Bootstrap, à condition que les deux règles aient une priorité CSS équivalente. Ainsi, style.css doit être placé après la feuille Bootstrap dans <head>.
 
 **6. Intérêt et coût d'un framework CSS**
 
-> 
+>Un framework comme Bootstrap permet de créer rapidement une interface responsive grâce à des composants et classes prêts à l’emploi. Son coût est l’apprentissage de ses conventions, la dépendance à sa structure et parfois l’écrasement ou la personnalisation de ses styles.
 
 ---
 
 ## 7. Bilan
 
-- **Une notion maintenant claire** :
-- **Une notion encore floue** :
-- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :
-- **Part du travail assistée par l'IA** (estimation en %) :
+- **Une notion maintenant claire** :l’utilité des balises sémantiques HTML, les attributs id et name.
+- **Une notion encore floue** :l’application exacte des variables CSS avec les composants Bootstrap.
+- **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  dans formulaire.html, data-bs-toggle="collapse"
+- **Part du travail assistée par l'IA** (estimation en %) :50%
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | ☒ |
+| Formulaire HTML | ☐ | ☐ | ☐ | ☒ |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☒ | ☐ |
+| Grille Bootstrap | ☐ | ☐ | ☒ | ☐ |
+| Tests responsive | ☐ | ☐ | ☒ | ☐ |
 
 ---
 
