@@ -35,7 +35,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 |18:25 | 2 |j'ai modifier la page de liste.php pour afficher les donnees dans la base de donnee sqlite au lieu de donnee statique et aussi la pastille de couleur selon l'état |-|-|
 |20:12 | 3 |Factorisation de code dans formulaire.php en suivant le cahier de charge donnee |-|-|
 |20:55| 4 |mise a jours du code de detail.php pour la page afficher le veritable detail si on veut voir un detail d'un equipement et aussi modification de redirection de page a la page detail.php apres un formulaire de pret enregistrer|-|-|
-| | 5 | | | |
+|21:15 | 5 |AJout de fichier header et footer afin d'importer leur contenu dans chaque page donc pas besoin de mettre de header et footer dans les page mais juste importer ces fichier dans les pages |-|-|
 | | 6 | | | |
 | | 7 | | | |
 
@@ -55,7 +55,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 
-> Réponse :
+> Réponse :j’avais environ 39 lignes répétées dans l’en-tête, la navigation et le pied de page. include affiche un avertissement si le fichier manque, puis continue; require arrête le script. Le partage de variables est fragile, car les fichiers inclus dépendent de variables définies ailleurs : si elles sont absentes ou mal nommées, la page peut afficher un résultat incorrect.
 
 **Partie 6 : une requête préparée suffit-elle à elle seule à protéger l'application ? L'échappement HTML et la requête préparée sont-ils interchangeables ?**
 

@@ -28,27 +28,10 @@ $requete = $pdo->prepare(
 );
 $requete->execute([$id]);
 $prets = $requete->fetchAll();
+$titrePage = 'Détail équipement | Prêt de matériel';
+$pageActive = 'equipements';
+require __DIR__ . '/inc/header.php';
 ?>
-
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <title>Détail équipement | Prêt de matériel</title>
-</head>
-
-<body>
-    <nav class="navbar navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="liste.php">
-                Prêt de matériel
-            </a>
-        </div>
-    </nav>
-    <main class="container my-5">
         <h1>Détail de l'équipement</h1>
 
         <p><strong>Référence :</strong> <?= e($equipement['reference']) ?></p>
@@ -84,8 +67,4 @@ $prets = $requete->fetchAll();
                 <?php endforeach; ?>
             </ul>
         <?php endif; ?>
-    </main>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-
-</html>
+<?php require __DIR__ . '/inc/footer.php'; ?>
