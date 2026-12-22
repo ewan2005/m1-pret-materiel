@@ -31,7 +31,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 |---|---|---|---|---|
-| | 1 | | | |
+|17:55 | 1 |j'ai creer le script dans schema.sql,la connexion au base de donnee dans db.php et ensuite le script d'installation dans init.php |ce que je devais remplir dans le init.php et dans db.php il y avait quelque notion dans php que je ne savais pas encore|j'ai du me documenter|
 | | 2 | | | |
 | | 3 | | | |
 | | 4 | | | |
@@ -43,7 +43,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 1 : quelle différence de comportement entre `php init.php` lancé une première fois et une seconde fois ? Quel rôle joue `PDO::ERRMODE_EXCEPTION` ? Pourquoi le fichier `.sqlite` n'est-il pas versionné ?**
 
-> Réponse :
+> Réponse :le comportement entre php init.php lancé une première fois et une seconde fois c'est que La première fois, le script crée la base. La deuxième fois, il la recrée et efface les anciennes données. PDO::ERRMODE_EXCEPTION signale les erreurs. Le fichier .sqlite n’est pas versionné, car il est recréé par le script.
 
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
