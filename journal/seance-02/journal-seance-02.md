@@ -36,7 +36,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 |20:12 | 3 |Factorisation de code dans formulaire.php en suivant le cahier de charge donnee |-|-|
 |20:55| 4 |mise a jours du code de detail.php pour la page afficher le veritable detail si on veut voir un detail d'un equipement et aussi modification de redirection de page a la page detail.php apres un formulaire de pret enregistrer|-|-|
 |21:15 | 5 |AJout de fichier header et footer afin d'importer leur contenu dans chaque page donc pas besoin de mettre de header et footer dans les page mais juste importer ces fichier dans les pages |-|-|
-| | 6 | | | |
+|21:30 | 6 |J’ai testé l’injection SQL et la faille XSS, puis remis les protections.|J’ai eu du mal à comprendre pourquoi les protections sont différentes.|J’ai utilisé une requête préparée pour SQL et e() pour l’affichage HTML.|
 | | 7 | | | |
 
 ### Questions posées par le TP
@@ -59,7 +59,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 6 : une requête préparée suffit-elle à elle seule à protéger l'application ? L'échappement HTML et la requête préparée sont-ils interchangeables ?**
 
-> Réponse :
+> Réponse :Une requête préparée protège les valeurs utilisées dans une requête SQL contre l’injection. htmlspecialchars protège les valeurs affichées dans une page HTML contre l’exécution de code, comme une attaque XSS. Ces protections servent à des endroits différents et ne sont donc pas interchangeables.
 
 ---
 
