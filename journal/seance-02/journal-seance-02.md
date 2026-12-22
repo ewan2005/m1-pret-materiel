@@ -33,7 +33,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 |---|---|---|---|---|
 |17:55 | 1 |j'ai creer le script dans schema.sql,la connexion au base de donnee dans db.php et ensuite le script d'installation dans init.php |ce que je devais remplir dans le init.php et dans db.php il y avait quelque notion dans php que je ne savais pas encore|j'ai du me documenter|
 |18:25 | 2 |j'ai modifier la page de liste.php pour afficher les donnees dans la base de donnee sqlite au lieu de donnee statique et aussi la pastille de couleur selon l'état |-|-|
-| | 3 | | | |
+|20:12 | 3 |Factorisation de code dans formulaire.php en suivant le cahier de charge donnee |-|-|
 | | 4 | | | |
 | | 5 | | | |
 | | 6 | | | |
@@ -51,7 +51,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 
-> Réponse :
+> Réponse :A l'actualisation (F5) après un enregistrement c'est que  la redirection vers liste.php évite de renvoyer le formulaire quand j’appuie sur F5.Sans redirection, le navigateur pourrait renvoyer le POST et enregistrer le prêt une deuxième fois.
 
 **Partie 5 : combien de lignes étaient identiques entre vos pages avant la factorisation ? Quelle différence entre `include` et `require` ? Qu'y a-t-il de fragile dans le partage de variables entre fichiers ?**
 
