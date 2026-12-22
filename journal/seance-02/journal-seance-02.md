@@ -34,7 +34,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 |17:55 | 1 |j'ai creer le script dans schema.sql,la connexion au base de donnee dans db.php et ensuite le script d'installation dans init.php |ce que je devais remplir dans le init.php et dans db.php il y avait quelque notion dans php que je ne savais pas encore|j'ai du me documenter|
 |18:25 | 2 |j'ai modifier la page de liste.php pour afficher les donnees dans la base de donnee sqlite au lieu de donnee statique et aussi la pastille de couleur selon l'état |-|-|
 |20:12 | 3 |Factorisation de code dans formulaire.php en suivant le cahier de charge donnee |-|-|
-| | 4 | | | |
+|20:55| 4 |mise a jours du code de detail.php pour la page afficher le veritable detail si on veut voir un detail d'un equipement et aussi modification de redirection de page a la page detail.php apres un formulaire de pret enregistrer|-|-|
 | | 5 | | | |
 | | 6 | | | |
 | | 7 | | | |
